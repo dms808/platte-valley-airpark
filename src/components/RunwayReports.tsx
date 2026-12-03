@@ -15,11 +15,11 @@ interface RunwayReportsProps {
 
 export default function RunwayReports({ reports }: RunwayReportsProps) {
   return (
-    <section className="bg-[#1a1a1a] py-20 px-4">
+    <section className="bg-[#000000] py-20 px-4">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
-          <p className="text-[#BD212F] text-sm font-bold tracking-widest uppercase mb-3">From the Field</p>
+          <p className="text-[#ef1100] text-sm font-bold tracking-widest uppercase mb-3">From the Field</p>
           <h2 className="text-4xl font-serif font-bold text-white mb-4">Runway Reports</h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Conditions, community, and real-world flying wisdom from 18V and beyond.
@@ -33,7 +33,7 @@ export default function RunwayReports({ reports }: RunwayReportsProps) {
               {/* Category + Date */}
               <div className="flex justify-between items-center mb-3">
                 <div className="flex items-center gap-2">
-                  <span className="text-[#BD212F] text-xs font-bold uppercase tracking-wider">
+                  <span className="text-[#ef1100] text-xs font-bold uppercase tracking-wider">
                     {report.category}
                   </span>
                   {report.source === 'linkedin' && (
@@ -61,7 +61,7 @@ export default function RunwayReports({ reports }: RunwayReportsProps) {
                     href={report.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#BD212F] text-sm font-semibold mt-2 inline-block hover:underline"
+                    className="text-[#ef1100] text-sm font-semibold mt-2 inline-block hover:underline"
                   >
                     Read more →
                   </a>

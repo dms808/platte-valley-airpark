@@ -4,12 +4,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'airpark-red': '#BD212F',
-        'dark-charcoal': '#1a1a1a',
+        'airpark-red': '#ef1100',
+        'dark-charcoal': '#000000',
       },
       fontFamily: {
-        serif: ['Georgia', 'Times New Roman', 'serif'],
-        cursive: ['Dancing Script', 'cursive'],
+        serif: ['Barlow Condensed', 'Arial', 'sans-serif'],
+        sans: ['Source Sans 3', 'Arial', 'sans-serif'],
       },
     },
   },
