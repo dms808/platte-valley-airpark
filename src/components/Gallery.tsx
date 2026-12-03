@@ -13,8 +13,8 @@ export default function Gallery() {
 
         {/* Section header */}
         <div className="text-center mb-12">
-          <p className="text-[#BD212F] text-sm font-bold tracking-widest uppercase mb-3">18V in Photos</p>
-          <h2 className="text-4xl font-serif font-bold text-[#1a1a1a]">The Field</h2>
+          <p className="text-[#000000] text-sm font-bold tracking-widest uppercase mb-3">18V in Photos</p>
+          <h2 className="text-4xl font-serif font-bold text-[#000000]">The Field</h2>
           <p className="text-gray-500 mt-3 text-sm">Updated weekly · {currentSet.label}</p>
         </div>
 

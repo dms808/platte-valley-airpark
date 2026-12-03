@@ -7,6 +7,19 @@
   to = "/pancake_breakfast_fly_in.html"
   status = 200
 
+# Training resources and the Cleared for Commercial players were removed.
+[[redirects]]
+  from = "/training"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/training/"
+  to = "/"
+  status = 301
+  force = true
+
 [build.environment]
   NODE_VERSION = "22"
 

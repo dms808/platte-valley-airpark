@@ -43,7 +43,7 @@ export default function GalleryPage() {
         {/* Hero bar */}
         <section className="bg-dark-charcoal text-white py-20 px-4 pt-32 md:pt-40">
           <div className="container mx-auto max-w-3xl text-center">
-            <p className="text-[#BD212F] text-sm font-bold tracking-widest uppercase mb-3">18V in Photos</p>
+            <p className="text-[#000000] text-sm font-bold tracking-widest uppercase mb-3">18V in Photos</p>
             <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4 leading-tight">Photo Gallery</h1>
             <p className="text-lg text-gray-300 max-w-xl mx-auto">
               Life at 18V, Platte Valley Airpark
