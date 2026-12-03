@@ -34,7 +34,7 @@ html {
 
 @layer base {
   h1, h2, h3, h4 {
-    font-family: "Barlow Condensed", Arial, sans-serif;
-    font-weight: 600;
+    font-family: "Libre Caslon Display", Georgia, serif;
+    font-weight: 400;
   }
 }

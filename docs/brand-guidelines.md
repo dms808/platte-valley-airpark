@@ -1,7 +1,7 @@
 # 18V Brand Guidelines
 
 **Version 1 — approved 3 December 2026**  
-Prepared for Dave Shull. Dave approved this draft as written on 3 December 2026, including the web support tints and the Barlow Condensed + Source Sans 3 pairing. Colors are taken from the official logo artwork and `BRAND-COLORS.pdf`.
+Prepared for Dave Shull. Dave approved the palette and web support tints on 3 December 2026. On the same day he kept the live-site type: DM Sans for body and UI, and Libre Caslon Display for headings and short taglines. Colors are taken from the official logo artwork and `BRAND-COLORS.pdf`.
 
 This file is the source of truth for the public website. The site check in `scripts/check-brand.mjs` fails when a color or font outside this list is introduced.
 
@@ -96,25 +96,15 @@ For comparison only (not brand colors): the live site reds `#BD212F` (6.14:1 on 
 
 ---
 
-## 3. Typography (proposal)
+## 3. Typography
 
-Box has **no font files and no type guidance** in the brand PDF. Everything below is a proposal for Dave to approve.
+Approved by Dave on 3 December 2026. Loaded from Google Fonts in `codex-redesign/site/assets/style.css`.
 
-The 18V mark is a custom hexagonal badge with a four-blade propeller and a geometric, sharply cut 18V (an oblique split V, a flared `1`, a vertical `8`). The letterforms are a sans construction, not a serif and not a script.
+- **Body and UI:** [DM Sans](https://fonts.google.com/specimen/DM+Sans), weights 400, 500, 600, and 700. CSS variable `--sans`, with Arial then `sans-serif` as fallbacks.
+- **Headings:** [Libre Caslon Display](https://fonts.google.com/specimen/Libre+Caslon+Display), weight 400. CSS variable `--serif` on `h1` and `h2`, with Georgia then `serif` as fallbacks. Sizes stay `clamp(3.6rem, 6.5vw, 6.2rem)` for `h1` and `clamp(2.6rem, 4vw, 4rem)` for `h2`, with `line-height: 1.02` and `letter-spacing: -0.025em`.
+- **Accent / display:** Libre Caslon Display, the same face, for short taglines only. The homepage line “Good fuel. Great company.” is HTML text, not an image: an `h1` in `.hero` on `codex-redesign/site/index.html`, which inherits `--serif`. Do not set body copy, navigation, or buttons in this face. `h3` and smaller UI stay in DM Sans.
 
-**Proposed pairing (free Google Fonts):**
-
-- **Headlines:** [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed), semibold or bold. A geometric condensed sans that sits comfortably next to the custom V.
-- **Body and UI:** [Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3), regular and semibold. Readable on the web, also free.
-
-**What the site uses now (not official brand type):**
-
-- Live public pages (Codex918 redesign, in production since 6 October 2026): **DM Sans** for body/UI and **Libre Caslon Display** (fallback Georgia) for headings, loaded from Google Fonts in `/assets/style.css`.
-- Leftover Next.js pages still live at `/training/` (and `/404/`): **Georgia / Times New Roman** for headings and **Dancing Script** for at least one heading style, plus Tailwind’s system sans.
-- `/dashboard.html`: system UI stack (`-apple-system`, `'SF Pro Display'`, `'Helvetica Neue'`).
-- Newsletter templates in Box use Arial / Helvetica and are not a brand guide.
-
-Dancing Script and Libre Caslon Display are not derived from the logo letterforms. If Dave prefers to keep DM Sans or Libre Caslon for the website, that should be an explicit exception, not an accidental leftover.
+`/dashboard.html` may keep the system UI stack. Newsletter HTML in Box still uses Arial / Helvetica and is not this web pairing.
 
 ---
 
@@ -163,7 +153,7 @@ Approved by Dave on 3 December 2026:
 
 1. `#ef1100` / `#000000` / `#f7f7f7` (plus `#ffffff` in the artwork) are the only official brand colors. `#BD212F` and `#b83430` are retired.
 2. Web tints `#bf0e00`, `#fde2e0`, `#d9d9d9`, and `#4a4a4a` are approved.
-3. Type pairing is Barlow Condensed for headings and Source Sans 3 for body and UI.
+3. Type is DM Sans for body and UI, and Libre Caslon Display for headings and short taglines (including “Good fuel. Great company.”).
 4. Small red-on-white text is not AA, so body text stays black. Small buttons use black text on red.
 5. The public site follows this file. `scripts/check-brand.mjs` (also `npm run brand:check`, and the `brand` GitHub Actions workflow) enforces it.
 
@@ -175,6 +165,6 @@ Documented exceptions:
 
 - `#0a66c2` on the LinkedIn “in” badge in `src/components/RunwayReports.tsx` (third-party mark).
 - `/dashboard.html` may keep the system UI font stack (`-apple-system`, `SF Pro Display`, `Helvetica Neue`) and `monospace` for code. Its colors still come from this palette. Chart series and the Facebook, Instagram, and LinkedIn tiles use red, red hover, wash, white, paper, and line instead of a separate rainbow or network brand colors.
-- Photos, the Google Forms order embed, podcast audio, and the checkride flashcard iframe are third-party content and are not recolored.
-- `out/_next/` is leftover Next.js output that no public page loads. The check skips it.
+- Photos and the Google Forms order embed are third-party content and are not recolored.
+- `/training` and `/training/` redirect to `/`. The Cleared for Commercial players and the checkride flashcard embed are not on the site.
 

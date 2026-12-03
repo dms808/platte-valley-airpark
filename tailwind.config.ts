@@ -8,8 +8,8 @@ const config: Config = {
         'dark-charcoal': '#000000',
       },
       fontFamily: {
-        serif: ['Barlow Condensed', 'Arial', 'sans-serif'],
-        sans: ['Source Sans 3', 'Arial', 'sans-serif'],
+        serif: ['Libre Caslon Display', 'Georgia', 'serif'],
+        sans: ['DM Sans', 'Arial', 'sans-serif'],
       },
     },
   },

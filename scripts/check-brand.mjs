@@ -47,8 +47,10 @@ const ALLOWED_RGB = new Set([
 ]);
 
 const FONT_OK = new Set([
-  'barlow condensed',
-  'source sans 3',
+  'dm sans',
+  'libre caslon display',
+  'georgia',
+  'serif',
   'arial',
   'sans-serif',
   'monospace',
